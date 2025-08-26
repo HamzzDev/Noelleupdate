@@ -1,0 +1,94 @@
+{
+  "user": {
+    "6289508242211@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 0,
+      "money": 0,
+      "premium": false,
+      "name": "HamzzDev",
+      "age": 23,
+      "regTime": 1756145944416,
+      "registered": true
+    },
+    "628981958555:56@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "120363403994175687@g.us": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "6283148090235@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "Carmell"
+    },
+    "6289505536183@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "IstrinyaIlham",
+      "age": 25,
+      "regTime": 1756148927895,
+      "registered": true
+    },
+    "6283197076617@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "registered": true,
+      "name": "HamzzDev",
+      "age": 23,
+      "regTime": 1756149275574
+    },
+    "628981958555:58@s.whatsapp.net": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "User"
+    },
+    "undefined": {
+      "exp": 0,
+      "limit": 10,
+      "money": 0,
+      "premium": false,
+      "name": "HamzZ"
+    }
+  },
+  "group": {
+    "120363403994175687@g.us": {
+      "welcome": true,
+      "mute": false,
+      "antiLink": true,
+      "antiLinkWarn": {
+        "6283197076617@s.whatsapp.net": 4,
+        "6289508242211@s.whatsapp.net": 1
+      }
+    },
+    "120363394030255829@g.us": {
+      "welcome": false,
+      "mute": false
+    }
+  },
+  "owner": [],
+  "verif": {},
+  "settings": {
+    "backup": {
+      "enabled": true,
+      "lastBackup": 1756149966267
+    },
+    "restart_flag": false,
+    "autoBio": true
+  }
+}
